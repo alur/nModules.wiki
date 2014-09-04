@@ -1,20 +1,23 @@
 Modules
-* [nCalendar](nCalendar)
-* [nClock](nClock)
-* [nCore](nCore)
-* [nDesk](nDesk)
-* [nIcon](nIcon)
-* [nKey](nKey)
-* [nLabel](nLabel)
-* [nMediaInfo](nMediaInfo)
-* [nPopup](nPopup)
-* [nTask](nTask)
-* [nTaskSwitch](nTaskSwitch)
-* [nTray](nTray)
-* [nWallpaper](nWallpaper)
+* [[nCalendar]]
+* [[nClock]]
+* [[nCore]]
+* [[nDesk]]
+* [[nIcon]]
+* [[nKey]]
+* [[nLabel]]
+* [[nMediaInfo]]
+* [[nPopup]]
+* [[nTask]]
+* [[nTaskSwitch]]
+* [[nTray]]
+* [[nWallpaper]]
 
 Shared Settings
-* [Brush](Brush)
-* [Layout](Layout)
-* [State](State)
-* [Window](Window)
+* [[Brush]]
+* [[Layout]]
+* [[State]]
+* [[Window]]
+
+Misc
+* [[LiteStep compound module syntax|LSCompoundSyntax]]
