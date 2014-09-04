@@ -1,4 +1,4 @@
-Modules
+##### Modules
 * [[nCalendar]]
 * [[nClock]]
 * [[nCore]]
@@ -13,11 +13,11 @@ Modules
 * [[nTray]]
 * [[nWallpaper]]
 
-Shared Settings
+##### Shared Settings
 * [[Brush]]
 * [[Layout]]
 * [[State]]
 * [[Window]]
 
-Misc
-* [[LiteStep compound module syntax|LSCompoundSyntax]]
+##### Misc
+* [[LiteStep compound attribute syntax|LSCompoundSyntax]]
