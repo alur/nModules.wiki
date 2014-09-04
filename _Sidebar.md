@@ -8,16 +8,18 @@
 * [[nLabel]]
 * [[nMediaInfo]]
 * [[nPopup]]
+* [[nStartMenu]]
 * [[nTask]]
 * [[nTaskSwitch]]
 * [[nTray]]
+* [[nVWM]]
 * [[nWallpaper]]
 
 ##### Shared Settings
+* [[Window]]
+* [[State]]
 * [[Brush]]
 * [[Layout]]
-* [[State]]
-* [[Window]]
 
 ##### Misc
 * [[LiteStep compound attribute syntax|LSCompoundSyntax]]
