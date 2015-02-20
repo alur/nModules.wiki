@@ -1,4 +1,4 @@
-A [Window](Window) state. All Windows contain a base state, and generally some additional states.
+A [Window](Window) state. All Windows have a base state, and generally some additional states. Additional Window states define a deviation of the base state settings. Means, you don't need to specify all possiblу parameters, in majority of cases an alternate state will inherit [most of] base state settings.
 
 ## Brushes
 All states have the following 4 brushes:
