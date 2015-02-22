@@ -57,4 +57,4 @@ Module
     }
 }
 ```
-…however, such creativity is not recommended. Please keep it sensible for the sake of those who might be reading your theme after your death.
+…however, such creativity is not recommended. Please keep it sensible for the sake of those who might be reading your theme after your passing.
