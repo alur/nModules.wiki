@@ -4,7 +4,7 @@ All drawing in the nModules is done with brushes.
 General settings
 
 ### BrushType
-**[Enumeration](Enumeration)**. What type of brush this is. SolidColor, Image, LinearGradient, orRadialGradient.  
+**[Enumeration](Enumeration)**. What type of brush this is. SolidColor, Image, LinearGradient, or RadialGradient.  
 **Default Value:** SolidColor
 
 ## SolidColor
