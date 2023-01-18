@@ -102,6 +102,13 @@ Default Value: *100*
 ## Events
 Documentation coming soonish...
 
+### On
+
+Followed by one of event type: LeftClickDown, LeftClickUp, LeftDoubleClick, RightClickDown, RightClickUp, RightDoubleClick, MiddleClickDown, MiddleClickUp, MiddleDoubleClick (maybe there are more) and action to do.
+
+Syntax: \**prefix*On *event* none *action*  
+Example: *ClockOn LeftDoubleClick none !execute ["timedate.cpl"]
+
 ## Bangs
 These bangs can be used with any window that has a name.
 
